@@ -4,7 +4,7 @@ An original portfolio project demonstrating end-to-end data analytics using Pyth
 
 ## 🚀Live Demo
 
-[Open E-Commerce Business Intelligence Dashboard] (https://ecommerce-business-intelligence-dyeabwv2bnzzog9qwvpgen.streamlit.app/)
+[Open E-Commerce Business Intelligence Dashboard] (https://ecommerce-bi-dashboard.streamlit.app/)
 
 Explore interactive sales analytics, profitability, customer segmentation, returns and operational performance.
 
